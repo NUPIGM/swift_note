@@ -1,0 +1,89 @@
+{
+  "" : {
+    "diagnostics" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/SwiftNote_Sources-primary.dia",
+    "emit-module-dependencies" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/SwiftNote_Sources-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/SwiftNote_Sources-primary-emit-module.dia",
+    "pch" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/SwiftNote_Sources-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/SwiftNote_Sources-primary.swiftdeps"
+  },
+  "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Sources/swift107_Animal.swift" : {
+    "const-values" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift107_Animal.swiftconstvalues",
+    "dependencies" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift107_Animal.d",
+    "diagnostics" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift107_Animal.dia",
+    "index-unit-output-path" : "/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift107_Animal.o",
+    "llvm-bc" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift107_Animal.bc",
+    "object" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift107_Animal.o",
+    "swift-dependencies" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift107_Animal.swiftdeps",
+    "swiftmodule" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift107_Animal~partial.swiftmodule"
+  },
+  "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Sources/swift111_checkHelper.swift" : {
+    "const-values" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift111_checkHelper.swiftconstvalues",
+    "dependencies" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift111_checkHelper.d",
+    "diagnostics" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift111_checkHelper.dia",
+    "index-unit-output-path" : "/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift111_checkHelper.o",
+    "llvm-bc" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift111_checkHelper.bc",
+    "object" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift111_checkHelper.o",
+    "swift-dependencies" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift111_checkHelper.swiftdeps",
+    "swiftmodule" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift111_checkHelper~partial.swiftmodule"
+  },
+  "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Sources/swift113_checkHelper.swift" : {
+    "const-values" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift113_checkHelper.swiftconstvalues",
+    "dependencies" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift113_checkHelper.d",
+    "diagnostics" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift113_checkHelper.dia",
+    "index-unit-output-path" : "/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift113_checkHelper.o",
+    "llvm-bc" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift113_checkHelper.bc",
+    "object" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift113_checkHelper.o",
+    "swift-dependencies" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift113_checkHelper.swiftdeps",
+    "swiftmodule" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift113_checkHelper~partial.swiftmodule"
+  },
+  "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Sources/swift114_checkHelper.swift" : {
+    "const-values" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift114_checkHelper.swiftconstvalues",
+    "dependencies" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift114_checkHelper.d",
+    "diagnostics" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift114_checkHelper.dia",
+    "index-unit-output-path" : "/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift114_checkHelper.o",
+    "llvm-bc" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift114_checkHelper.bc",
+    "object" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift114_checkHelper.o",
+    "swift-dependencies" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift114_checkHelper.swiftdeps",
+    "swiftmodule" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift114_checkHelper~partial.swiftmodule"
+  },
+  "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Sources/swift116_入圍名單.swift" : {
+    "const-values" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift116_入圍名單.swiftconstvalues",
+    "dependencies" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift116_入圍名單.d",
+    "diagnostics" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift116_入圍名單.dia",
+    "index-unit-output-path" : "/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift116_入圍名單.o",
+    "llvm-bc" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift116_入圍名單.bc",
+    "object" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift116_入圍名單.o",
+    "swift-dependencies" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift116_入圍名單.swiftdeps",
+    "swiftmodule" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift116_入圍名單~partial.swiftmodule"
+  },
+  "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Sources/swift117_checkHelper.swift" : {
+    "const-values" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift117_checkHelper.swiftconstvalues",
+    "dependencies" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift117_checkHelper.d",
+    "diagnostics" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift117_checkHelper.dia",
+    "index-unit-output-path" : "/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift117_checkHelper.o",
+    "llvm-bc" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift117_checkHelper.bc",
+    "object" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift117_checkHelper.o",
+    "swift-dependencies" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift117_checkHelper.swiftdeps",
+    "swiftmodule" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift117_checkHelper~partial.swiftmodule"
+  },
+  "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Sources/swift118_checkHelper.swift" : {
+    "const-values" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift118_checkHelper.swiftconstvalues",
+    "dependencies" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift118_checkHelper.d",
+    "diagnostics" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift118_checkHelper.dia",
+    "index-unit-output-path" : "/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift118_checkHelper.o",
+    "llvm-bc" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift118_checkHelper.bc",
+    "object" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift118_checkHelper.o",
+    "swift-dependencies" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift118_checkHelper.swiftdeps",
+    "swiftmodule" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift118_checkHelper~partial.swiftmodule"
+  },
+  "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Sources/swift119_checkHelper.swift" : {
+    "const-values" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift119_checkHelper.swiftconstvalues",
+    "dependencies" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift119_checkHelper.d",
+    "diagnostics" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift119_checkHelper.dia",
+    "index-unit-output-path" : "/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift119_checkHelper.o",
+    "llvm-bc" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift119_checkHelper.bc",
+    "object" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift119_checkHelper.o",
+    "swift-dependencies" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift119_checkHelper.swiftdeps",
+    "swiftmodule" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex/SwiftNote.build/Debug/SwiftNote_Sources.build/Objects-normal/arm64/swift119_checkHelper~partial.swiftmodule"
+  }
+}

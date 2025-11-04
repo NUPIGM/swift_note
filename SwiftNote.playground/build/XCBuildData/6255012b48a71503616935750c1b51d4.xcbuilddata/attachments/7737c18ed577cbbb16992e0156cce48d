@@ -1,0 +1,29 @@
+{
+  "" : {
+    "diagnostics" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N103_运算类型的限制_PageSources.build/Objects-normal/x86_64/N103_运算类型的限制_PageSources-primary.dia",
+    "emit-module-dependencies" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N103_运算类型的限制_PageSources.build/Objects-normal/x86_64/N103_运算类型的限制_PageSources-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N103_运算类型的限制_PageSources.build/Objects-normal/x86_64/N103_运算类型的限制_PageSources-primary-emit-module.dia",
+    "pch" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N103_运算类型的限制_PageSources.build/Objects-normal/x86_64/N103_运算类型的限制_PageSources-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N103_运算类型的限制_PageSources.build/Objects-normal/x86_64/N103_运算类型的限制_PageSources-primary.swiftdeps"
+  },
+  "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/103.运算类型的限制.xcplaygroundpage/Sources/swift103_answer.swift" : {
+    "const-values" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N103_运算类型的限制_PageSources.build/Objects-normal/x86_64/swift103_answer.swiftconstvalues",
+    "dependencies" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N103_运算类型的限制_PageSources.build/Objects-normal/x86_64/swift103_answer.d",
+    "diagnostics" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N103_运算类型的限制_PageSources.build/Objects-normal/x86_64/swift103_answer.dia",
+    "index-unit-output-path" : "/SwiftNote.build/Debug/N103_运算类型的限制_PageSources.build/Objects-normal/x86_64/swift103_answer.o",
+    "llvm-bc" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N103_运算类型的限制_PageSources.build/Objects-normal/x86_64/swift103_answer.bc",
+    "object" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N103_运算类型的限制_PageSources.build/Objects-normal/x86_64/swift103_answer.o",
+    "swift-dependencies" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N103_运算类型的限制_PageSources.build/Objects-normal/x86_64/swift103_answer.swiftdeps",
+    "swiftmodule" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N103_运算类型的限制_PageSources.build/Objects-normal/x86_64/swift103_answer~partial.swiftmodule"
+  },
+  "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/103.运算类型的限制.xcplaygroundpage/Sources/swift103_assignment.swift" : {
+    "const-values" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N103_运算类型的限制_PageSources.build/Objects-normal/x86_64/swift103_assignment.swiftconstvalues",
+    "dependencies" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N103_运算类型的限制_PageSources.build/Objects-normal/x86_64/swift103_assignment.d",
+    "diagnostics" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N103_运算类型的限制_PageSources.build/Objects-normal/x86_64/swift103_assignment.dia",
+    "index-unit-output-path" : "/SwiftNote.build/Debug/N103_运算类型的限制_PageSources.build/Objects-normal/x86_64/swift103_assignment.o",
+    "llvm-bc" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N103_运算类型的限制_PageSources.build/Objects-normal/x86_64/swift103_assignment.bc",
+    "object" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N103_运算类型的限制_PageSources.build/Objects-normal/x86_64/swift103_assignment.o",
+    "swift-dependencies" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N103_运算类型的限制_PageSources.build/Objects-normal/x86_64/swift103_assignment.swiftdeps",
+    "swiftmodule" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N103_运算类型的限制_PageSources.build/Objects-normal/x86_64/swift103_assignment~partial.swiftmodule"
+  }
+}

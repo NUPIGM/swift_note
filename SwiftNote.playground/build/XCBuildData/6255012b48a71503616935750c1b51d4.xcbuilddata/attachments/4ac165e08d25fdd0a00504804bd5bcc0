@@ -1,0 +1,29 @@
+{
+  "" : {
+    "diagnostics" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N109_流程控制_PageSources.build/Objects-normal/arm64/N109_流程控制_PageSources-primary.dia",
+    "emit-module-dependencies" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N109_流程控制_PageSources.build/Objects-normal/arm64/N109_流程控制_PageSources-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N109_流程控制_PageSources.build/Objects-normal/arm64/N109_流程控制_PageSources-primary-emit-module.dia",
+    "pch" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N109_流程控制_PageSources.build/Objects-normal/arm64/N109_流程控制_PageSources-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N109_流程控制_PageSources.build/Objects-normal/arm64/N109_流程控制_PageSources-primary.swiftdeps"
+  },
+  "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/109.流程控制.xcplaygroundpage/Sources/swift109_answer.swift" : {
+    "const-values" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N109_流程控制_PageSources.build/Objects-normal/arm64/swift109_answer.swiftconstvalues",
+    "dependencies" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N109_流程控制_PageSources.build/Objects-normal/arm64/swift109_answer.d",
+    "diagnostics" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N109_流程控制_PageSources.build/Objects-normal/arm64/swift109_answer.dia",
+    "index-unit-output-path" : "/SwiftNote.build/Debug/N109_流程控制_PageSources.build/Objects-normal/arm64/swift109_answer.o",
+    "llvm-bc" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N109_流程控制_PageSources.build/Objects-normal/arm64/swift109_answer.bc",
+    "object" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N109_流程控制_PageSources.build/Objects-normal/arm64/swift109_answer.o",
+    "swift-dependencies" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N109_流程控制_PageSources.build/Objects-normal/arm64/swift109_answer.swiftdeps",
+    "swiftmodule" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N109_流程控制_PageSources.build/Objects-normal/arm64/swift109_answer~partial.swiftmodule"
+  },
+  "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/109.流程控制.xcplaygroundpage/Sources/swift109_assignment.swift" : {
+    "const-values" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N109_流程控制_PageSources.build/Objects-normal/arm64/swift109_assignment.swiftconstvalues",
+    "dependencies" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N109_流程控制_PageSources.build/Objects-normal/arm64/swift109_assignment.d",
+    "diagnostics" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N109_流程控制_PageSources.build/Objects-normal/arm64/swift109_assignment.dia",
+    "index-unit-output-path" : "/SwiftNote.build/Debug/N109_流程控制_PageSources.build/Objects-normal/arm64/swift109_assignment.o",
+    "llvm-bc" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N109_流程控制_PageSources.build/Objects-normal/arm64/swift109_assignment.bc",
+    "object" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N109_流程控制_PageSources.build/Objects-normal/arm64/swift109_assignment.o",
+    "swift-dependencies" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N109_流程控制_PageSources.build/Objects-normal/arm64/swift109_assignment.swiftdeps",
+    "swiftmodule" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N109_流程控制_PageSources.build/Objects-normal/arm64/swift109_assignment~partial.swiftmodule"
+  }
+}

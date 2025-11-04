@@ -1,0 +1,19 @@
+{
+  "" : {
+    "diagnostics" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N117_protocal_PageContents.build/Objects-normal/x86_64/N117_protocal_PageContents-primary.dia",
+    "emit-module-dependencies" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N117_protocal_PageContents.build/Objects-normal/x86_64/N117_protocal_PageContents-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N117_protocal_PageContents.build/Objects-normal/x86_64/N117_protocal_PageContents-primary-emit-module.dia",
+    "pch" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N117_protocal_PageContents.build/Objects-normal/x86_64/N117_protocal_PageContents-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N117_protocal_PageContents.build/Objects-normal/x86_64/N117_protocal_PageContents-primary.swiftdeps"
+  },
+  "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/117.protocal.xcplaygroundpage/Contents.swift" : {
+    "const-values" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N117_protocal_PageContents.build/Objects-normal/x86_64/Contents.swiftconstvalues",
+    "dependencies" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N117_protocal_PageContents.build/Objects-normal/x86_64/Contents.d",
+    "diagnostics" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N117_protocal_PageContents.build/Objects-normal/x86_64/Contents.dia",
+    "index-unit-output-path" : "/SwiftNote.build/Debug/N117_protocal_PageContents.build/Objects-normal/x86_64/Contents.o",
+    "llvm-bc" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N117_protocal_PageContents.build/Objects-normal/x86_64/Contents.bc",
+    "object" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N117_protocal_PageContents.build/Objects-normal/x86_64/Contents.o",
+    "swift-dependencies" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N117_protocal_PageContents.build/Objects-normal/x86_64/Contents.swiftdeps",
+    "swiftmodule" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/build/SwiftNote.build/Debug/N117_protocal_PageContents.build/Objects-normal/x86_64/Contents~partial.swiftmodule"
+  }
+}

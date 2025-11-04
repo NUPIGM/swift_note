@@ -1,0 +1,175 @@
+{
+  "buildCommand" : {
+    "command" : "prepareForIndexing",
+    "enableIndexBuildArena" : false,
+    "targets" : null
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N101_认识变量_print_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/101.认识变量&print.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:contents-N101_认识变量_print_PageContents-PLAYGROUND-TARGET:contents-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/101.认识变量&print.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N102_数学运算符_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/102.数学运算符.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:contents-N102_数学运算符_PageContents-PLAYGROUND-TARGET:contents-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/102.数学运算符.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N103_运算类型的限制_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/103.运算类型的限制.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:contents-N103_运算类型的限制_PageContents-PLAYGROUND-TARGET:contents-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/103.运算类型的限制.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N104_文字类型_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/104.文字类型.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:contents-N104_文字类型_PageContents-PLAYGROUND-TARGET:contents-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/104.文字类型.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N105_bool值的使用_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/105.bool值的使用.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:contents-N105_bool值的使用_PageContents-PLAYGROUND-TARGET:contents-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/105.bool值的使用.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:contents-N106_逻辑运算子_PageContents-PLAYGROUND-TARGET:contents-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/106.逻辑运算子.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N106_逻辑运算子_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/106.逻辑运算子.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N107_Function_Meth_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/107.Function&Meth.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:contents-N107_Function_Meth_PageContents-PLAYGROUND-TARGET:contents-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/107.Function&Meth.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N108_Tuple_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/108.Tuple.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:contents-N108_Tuple_PageContents-PLAYGROUND-TARGET:contents-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/108.Tuple.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N109_流程控制_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/109.流程控制.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:contents-N109_流程控制_PageContents-PLAYGROUND-TARGET:contents-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/109.流程控制.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:contents-N110_Range_PageContents-PLAYGROUND-TARGET:contents-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/110.Range.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N110_Range_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/110.Range.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:contents-N111_Switch_PageContents-PLAYGROUND-TARGET:contents-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/111.Switch.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N111_Switch_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/111.Switch.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:contents-N112_Array_PageContents-PLAYGROUND-TARGET:contents-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/112.Array.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N112_Array_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/112.Array.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N113_Continue___break_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/113.Continue & break.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:contents-N113_Continue___break_PageContents-PLAYGROUND-TARGET:contents-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/113.Continue & break.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:contents-N114_Repeat_While_PageContents-PLAYGROUND-TARGET:contents-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/114.Repeat While.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N114_Repeat_While_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/114.Repeat While.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:contents-N115_Set___Hashable_PageContents-PLAYGROUND-TARGET:contents-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/115.Set & Hashable.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N115_Set___Hashable_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/115.Set & Hashable.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N116_Dictionary_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/116.Dictionary.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:contents-N116_Dictionary_PageContents-PLAYGROUND-TARGET:contents-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/116.Dictionary.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N117_protocal_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/117.protocal.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:contents-N117_protocal_PageContents-PLAYGROUND-TARGET:contents-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/117.protocal.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N118_Function_引参_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/118.Function&引参.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:contents-N118_Function_引参_PageContents-PLAYGROUND-TARGET:contents-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/118.Function&引参.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N119_sorted_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/119.sorted.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:contents-N119_sorted_PageContents-PLAYGROUND-TARGET:contents-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/119.sorted.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-SwiftNote_Sources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:contents-SwiftNote_Contents-PLAYGROUND-TARGET:contents-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:contents-Untitled_Page_2_PageContents-PLAYGROUND-TARGET:contents-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/Untitled Page 2.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-Untitled_Page_2_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/Untitled Page 2.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:contents-Untitled_Page_PageContents-PLAYGROUND-TARGET:contents-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/Untitled Page.xcplaygroundpage"
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-Untitled_Page_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/Untitled Page.xcplaygroundpage"
+    }
+  ],
+  "containerPath" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground",
+  "continueBuildingAfterErrors" : true,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "",
+      "buildProductsPath" : "",
+      "derivedDataPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData",
+      "indexDataStoreFolderPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/PrecompiledHeaders",
+      "pchPath" : ""
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "synthesized" : {
+        "table" : {
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "NO",
+          "ONLY_ACTIVE_ARCH" : "YES"
+        }
+      }
+    }
+  },
+  "qos" : "default",
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : true,
+  "useImplicitDependencies" : false,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : false
+}

@@ -1,0 +1,912 @@
+{
+  "buildCommand" : {
+    "command" : "preview",
+    "style" : "dynamicReplacement"
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N101_认识变量_print_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/101.认识变量&print.xcplaygroundpage",
+      "parameters" : {
+        "action" : "build",
+        "activeArchitecture" : "arm64",
+        "activeRunDestination" : {
+          "disableOnlyActiveArch" : false,
+          "platform" : "macosx",
+          "sdk" : "macosx26.0",
+          "sdkVariant" : "macos",
+          "supportedArchitectures" : [
+            "arm64e",
+            "arm64",
+            "x86_64"
+          ],
+          "targetArchitecture" : "arm64"
+        },
+        "arenaInfo" : {
+          "buildIntermediatesPath" : "",
+          "buildProductsPath" : "",
+          "derivedDataPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData",
+          "indexDataStoreFolderPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/DataStore",
+          "indexEnableDataStore" : true,
+          "indexPCHPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/PrecompiledHeaders",
+          "pchPath" : ""
+        },
+        "configurationName" : "Debug",
+        "overrides" : {
+          "synthesized" : {
+            "table" : {
+              "DSTROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/ReleaseProducts",
+              "ENABLE_PREVIEWS" : "YES",
+              "OBJROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex",
+              "SYMROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Products"
+            }
+          }
+        }
+      }
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N102_数学运算符_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/102.数学运算符.xcplaygroundpage",
+      "parameters" : {
+        "action" : "build",
+        "activeArchitecture" : "arm64",
+        "activeRunDestination" : {
+          "disableOnlyActiveArch" : false,
+          "platform" : "macosx",
+          "sdk" : "macosx26.0",
+          "sdkVariant" : "macos",
+          "supportedArchitectures" : [
+            "arm64e",
+            "arm64",
+            "x86_64"
+          ],
+          "targetArchitecture" : "arm64"
+        },
+        "arenaInfo" : {
+          "buildIntermediatesPath" : "",
+          "buildProductsPath" : "",
+          "derivedDataPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData",
+          "indexDataStoreFolderPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/DataStore",
+          "indexEnableDataStore" : true,
+          "indexPCHPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/PrecompiledHeaders",
+          "pchPath" : ""
+        },
+        "configurationName" : "Debug",
+        "overrides" : {
+          "synthesized" : {
+            "table" : {
+              "DSTROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/ReleaseProducts",
+              "ENABLE_PREVIEWS" : "YES",
+              "OBJROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex",
+              "SYMROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Products"
+            }
+          }
+        }
+      }
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N103_运算类型的限制_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/103.运算类型的限制.xcplaygroundpage",
+      "parameters" : {
+        "action" : "build",
+        "activeArchitecture" : "arm64",
+        "activeRunDestination" : {
+          "disableOnlyActiveArch" : false,
+          "platform" : "macosx",
+          "sdk" : "macosx26.0",
+          "sdkVariant" : "macos",
+          "supportedArchitectures" : [
+            "arm64e",
+            "arm64",
+            "x86_64"
+          ],
+          "targetArchitecture" : "arm64"
+        },
+        "arenaInfo" : {
+          "buildIntermediatesPath" : "",
+          "buildProductsPath" : "",
+          "derivedDataPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData",
+          "indexDataStoreFolderPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/DataStore",
+          "indexEnableDataStore" : true,
+          "indexPCHPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/PrecompiledHeaders",
+          "pchPath" : ""
+        },
+        "configurationName" : "Debug",
+        "overrides" : {
+          "synthesized" : {
+            "table" : {
+              "DSTROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/ReleaseProducts",
+              "ENABLE_PREVIEWS" : "YES",
+              "OBJROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex",
+              "SYMROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Products"
+            }
+          }
+        }
+      }
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N104_文字类型_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/104.文字类型.xcplaygroundpage",
+      "parameters" : {
+        "action" : "build",
+        "activeArchitecture" : "arm64",
+        "activeRunDestination" : {
+          "disableOnlyActiveArch" : false,
+          "platform" : "macosx",
+          "sdk" : "macosx26.0",
+          "sdkVariant" : "macos",
+          "supportedArchitectures" : [
+            "arm64e",
+            "arm64",
+            "x86_64"
+          ],
+          "targetArchitecture" : "arm64"
+        },
+        "arenaInfo" : {
+          "buildIntermediatesPath" : "",
+          "buildProductsPath" : "",
+          "derivedDataPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData",
+          "indexDataStoreFolderPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/DataStore",
+          "indexEnableDataStore" : true,
+          "indexPCHPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/PrecompiledHeaders",
+          "pchPath" : ""
+        },
+        "configurationName" : "Debug",
+        "overrides" : {
+          "synthesized" : {
+            "table" : {
+              "DSTROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/ReleaseProducts",
+              "ENABLE_PREVIEWS" : "YES",
+              "OBJROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex",
+              "SYMROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Products"
+            }
+          }
+        }
+      }
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N105_bool值的使用_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/105.bool值的使用.xcplaygroundpage",
+      "parameters" : {
+        "action" : "build",
+        "activeArchitecture" : "arm64",
+        "activeRunDestination" : {
+          "disableOnlyActiveArch" : false,
+          "platform" : "macosx",
+          "sdk" : "macosx26.0",
+          "sdkVariant" : "macos",
+          "supportedArchitectures" : [
+            "arm64e",
+            "arm64",
+            "x86_64"
+          ],
+          "targetArchitecture" : "arm64"
+        },
+        "arenaInfo" : {
+          "buildIntermediatesPath" : "",
+          "buildProductsPath" : "",
+          "derivedDataPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData",
+          "indexDataStoreFolderPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/DataStore",
+          "indexEnableDataStore" : true,
+          "indexPCHPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/PrecompiledHeaders",
+          "pchPath" : ""
+        },
+        "configurationName" : "Debug",
+        "overrides" : {
+          "synthesized" : {
+            "table" : {
+              "DSTROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/ReleaseProducts",
+              "ENABLE_PREVIEWS" : "YES",
+              "OBJROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex",
+              "SYMROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Products"
+            }
+          }
+        }
+      }
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N106_逻辑运算子_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/106.逻辑运算子.xcplaygroundpage",
+      "parameters" : {
+        "action" : "build",
+        "activeArchitecture" : "arm64",
+        "activeRunDestination" : {
+          "disableOnlyActiveArch" : false,
+          "platform" : "macosx",
+          "sdk" : "macosx26.0",
+          "sdkVariant" : "macos",
+          "supportedArchitectures" : [
+            "arm64e",
+            "arm64",
+            "x86_64"
+          ],
+          "targetArchitecture" : "arm64"
+        },
+        "arenaInfo" : {
+          "buildIntermediatesPath" : "",
+          "buildProductsPath" : "",
+          "derivedDataPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData",
+          "indexDataStoreFolderPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/DataStore",
+          "indexEnableDataStore" : true,
+          "indexPCHPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/PrecompiledHeaders",
+          "pchPath" : ""
+        },
+        "configurationName" : "Debug",
+        "overrides" : {
+          "synthesized" : {
+            "table" : {
+              "DSTROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/ReleaseProducts",
+              "ENABLE_PREVIEWS" : "YES",
+              "OBJROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex",
+              "SYMROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Products"
+            }
+          }
+        }
+      }
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N107_Function_Meth_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/107.Function&Meth.xcplaygroundpage",
+      "parameters" : {
+        "action" : "build",
+        "activeArchitecture" : "arm64",
+        "activeRunDestination" : {
+          "disableOnlyActiveArch" : false,
+          "platform" : "macosx",
+          "sdk" : "macosx26.0",
+          "sdkVariant" : "macos",
+          "supportedArchitectures" : [
+            "arm64e",
+            "arm64",
+            "x86_64"
+          ],
+          "targetArchitecture" : "arm64"
+        },
+        "arenaInfo" : {
+          "buildIntermediatesPath" : "",
+          "buildProductsPath" : "",
+          "derivedDataPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData",
+          "indexDataStoreFolderPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/DataStore",
+          "indexEnableDataStore" : true,
+          "indexPCHPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/PrecompiledHeaders",
+          "pchPath" : ""
+        },
+        "configurationName" : "Debug",
+        "overrides" : {
+          "synthesized" : {
+            "table" : {
+              "DSTROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/ReleaseProducts",
+              "ENABLE_PREVIEWS" : "YES",
+              "OBJROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex",
+              "SYMROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Products"
+            }
+          }
+        }
+      }
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N108_Tuple_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/108.Tuple.xcplaygroundpage",
+      "parameters" : {
+        "action" : "build",
+        "activeArchitecture" : "arm64",
+        "activeRunDestination" : {
+          "disableOnlyActiveArch" : false,
+          "platform" : "macosx",
+          "sdk" : "macosx26.0",
+          "sdkVariant" : "macos",
+          "supportedArchitectures" : [
+            "arm64e",
+            "arm64",
+            "x86_64"
+          ],
+          "targetArchitecture" : "arm64"
+        },
+        "arenaInfo" : {
+          "buildIntermediatesPath" : "",
+          "buildProductsPath" : "",
+          "derivedDataPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData",
+          "indexDataStoreFolderPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/DataStore",
+          "indexEnableDataStore" : true,
+          "indexPCHPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/PrecompiledHeaders",
+          "pchPath" : ""
+        },
+        "configurationName" : "Debug",
+        "overrides" : {
+          "synthesized" : {
+            "table" : {
+              "DSTROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/ReleaseProducts",
+              "ENABLE_PREVIEWS" : "YES",
+              "OBJROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex",
+              "SYMROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Products"
+            }
+          }
+        }
+      }
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N109_流程控制_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/109.流程控制.xcplaygroundpage",
+      "parameters" : {
+        "action" : "build",
+        "activeArchitecture" : "arm64",
+        "activeRunDestination" : {
+          "disableOnlyActiveArch" : false,
+          "platform" : "macosx",
+          "sdk" : "macosx26.0",
+          "sdkVariant" : "macos",
+          "supportedArchitectures" : [
+            "arm64e",
+            "arm64",
+            "x86_64"
+          ],
+          "targetArchitecture" : "arm64"
+        },
+        "arenaInfo" : {
+          "buildIntermediatesPath" : "",
+          "buildProductsPath" : "",
+          "derivedDataPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData",
+          "indexDataStoreFolderPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/DataStore",
+          "indexEnableDataStore" : true,
+          "indexPCHPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/PrecompiledHeaders",
+          "pchPath" : ""
+        },
+        "configurationName" : "Debug",
+        "overrides" : {
+          "synthesized" : {
+            "table" : {
+              "DSTROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/ReleaseProducts",
+              "ENABLE_PREVIEWS" : "YES",
+              "OBJROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex",
+              "SYMROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Products"
+            }
+          }
+        }
+      }
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N110_Range_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/110.Range.xcplaygroundpage",
+      "parameters" : {
+        "action" : "build",
+        "activeArchitecture" : "arm64",
+        "activeRunDestination" : {
+          "disableOnlyActiveArch" : false,
+          "platform" : "macosx",
+          "sdk" : "macosx26.0",
+          "sdkVariant" : "macos",
+          "supportedArchitectures" : [
+            "arm64e",
+            "arm64",
+            "x86_64"
+          ],
+          "targetArchitecture" : "arm64"
+        },
+        "arenaInfo" : {
+          "buildIntermediatesPath" : "",
+          "buildProductsPath" : "",
+          "derivedDataPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData",
+          "indexDataStoreFolderPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/DataStore",
+          "indexEnableDataStore" : true,
+          "indexPCHPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/PrecompiledHeaders",
+          "pchPath" : ""
+        },
+        "configurationName" : "Debug",
+        "overrides" : {
+          "synthesized" : {
+            "table" : {
+              "DSTROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/ReleaseProducts",
+              "ENABLE_PREVIEWS" : "YES",
+              "OBJROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex",
+              "SYMROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Products"
+            }
+          }
+        }
+      }
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N111_Switch_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/111.Switch.xcplaygroundpage",
+      "parameters" : {
+        "action" : "build",
+        "activeArchitecture" : "arm64",
+        "activeRunDestination" : {
+          "disableOnlyActiveArch" : false,
+          "platform" : "macosx",
+          "sdk" : "macosx26.0",
+          "sdkVariant" : "macos",
+          "supportedArchitectures" : [
+            "arm64e",
+            "arm64",
+            "x86_64"
+          ],
+          "targetArchitecture" : "arm64"
+        },
+        "arenaInfo" : {
+          "buildIntermediatesPath" : "",
+          "buildProductsPath" : "",
+          "derivedDataPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData",
+          "indexDataStoreFolderPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/DataStore",
+          "indexEnableDataStore" : true,
+          "indexPCHPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/PrecompiledHeaders",
+          "pchPath" : ""
+        },
+        "configurationName" : "Debug",
+        "overrides" : {
+          "synthesized" : {
+            "table" : {
+              "DSTROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/ReleaseProducts",
+              "ENABLE_PREVIEWS" : "YES",
+              "OBJROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex",
+              "SYMROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Products"
+            }
+          }
+        }
+      }
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N112_Array_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/112.Array.xcplaygroundpage",
+      "parameters" : {
+        "action" : "build",
+        "activeArchitecture" : "arm64",
+        "activeRunDestination" : {
+          "disableOnlyActiveArch" : false,
+          "platform" : "macosx",
+          "sdk" : "macosx26.0",
+          "sdkVariant" : "macos",
+          "supportedArchitectures" : [
+            "arm64e",
+            "arm64",
+            "x86_64"
+          ],
+          "targetArchitecture" : "arm64"
+        },
+        "arenaInfo" : {
+          "buildIntermediatesPath" : "",
+          "buildProductsPath" : "",
+          "derivedDataPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData",
+          "indexDataStoreFolderPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/DataStore",
+          "indexEnableDataStore" : true,
+          "indexPCHPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/PrecompiledHeaders",
+          "pchPath" : ""
+        },
+        "configurationName" : "Debug",
+        "overrides" : {
+          "synthesized" : {
+            "table" : {
+              "DSTROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/ReleaseProducts",
+              "ENABLE_PREVIEWS" : "YES",
+              "OBJROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex",
+              "SYMROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Products"
+            }
+          }
+        }
+      }
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N113_Continue___break_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/113.Continue & break.xcplaygroundpage",
+      "parameters" : {
+        "action" : "build",
+        "activeArchitecture" : "arm64",
+        "activeRunDestination" : {
+          "disableOnlyActiveArch" : false,
+          "platform" : "macosx",
+          "sdk" : "macosx26.0",
+          "sdkVariant" : "macos",
+          "supportedArchitectures" : [
+            "arm64e",
+            "arm64",
+            "x86_64"
+          ],
+          "targetArchitecture" : "arm64"
+        },
+        "arenaInfo" : {
+          "buildIntermediatesPath" : "",
+          "buildProductsPath" : "",
+          "derivedDataPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData",
+          "indexDataStoreFolderPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/DataStore",
+          "indexEnableDataStore" : true,
+          "indexPCHPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/PrecompiledHeaders",
+          "pchPath" : ""
+        },
+        "configurationName" : "Debug",
+        "overrides" : {
+          "synthesized" : {
+            "table" : {
+              "DSTROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/ReleaseProducts",
+              "ENABLE_PREVIEWS" : "YES",
+              "OBJROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex",
+              "SYMROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Products"
+            }
+          }
+        }
+      }
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N114_Repeat_While_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/114.Repeat While.xcplaygroundpage",
+      "parameters" : {
+        "action" : "build",
+        "activeArchitecture" : "arm64",
+        "activeRunDestination" : {
+          "disableOnlyActiveArch" : false,
+          "platform" : "macosx",
+          "sdk" : "macosx26.0",
+          "sdkVariant" : "macos",
+          "supportedArchitectures" : [
+            "arm64e",
+            "arm64",
+            "x86_64"
+          ],
+          "targetArchitecture" : "arm64"
+        },
+        "arenaInfo" : {
+          "buildIntermediatesPath" : "",
+          "buildProductsPath" : "",
+          "derivedDataPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData",
+          "indexDataStoreFolderPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/DataStore",
+          "indexEnableDataStore" : true,
+          "indexPCHPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/PrecompiledHeaders",
+          "pchPath" : ""
+        },
+        "configurationName" : "Debug",
+        "overrides" : {
+          "synthesized" : {
+            "table" : {
+              "DSTROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/ReleaseProducts",
+              "ENABLE_PREVIEWS" : "YES",
+              "OBJROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex",
+              "SYMROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Products"
+            }
+          }
+        }
+      }
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N115_Set___Hashable_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/115.Set & Hashable.xcplaygroundpage",
+      "parameters" : {
+        "action" : "build",
+        "activeArchitecture" : "arm64",
+        "activeRunDestination" : {
+          "disableOnlyActiveArch" : false,
+          "platform" : "macosx",
+          "sdk" : "macosx26.0",
+          "sdkVariant" : "macos",
+          "supportedArchitectures" : [
+            "arm64e",
+            "arm64",
+            "x86_64"
+          ],
+          "targetArchitecture" : "arm64"
+        },
+        "arenaInfo" : {
+          "buildIntermediatesPath" : "",
+          "buildProductsPath" : "",
+          "derivedDataPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData",
+          "indexDataStoreFolderPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/DataStore",
+          "indexEnableDataStore" : true,
+          "indexPCHPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/PrecompiledHeaders",
+          "pchPath" : ""
+        },
+        "configurationName" : "Debug",
+        "overrides" : {
+          "synthesized" : {
+            "table" : {
+              "DSTROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/ReleaseProducts",
+              "ENABLE_PREVIEWS" : "YES",
+              "OBJROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex",
+              "SYMROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Products"
+            }
+          }
+        }
+      }
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N116_Dictionary_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/116.Dictionary.xcplaygroundpage",
+      "parameters" : {
+        "action" : "build",
+        "activeArchitecture" : "arm64",
+        "activeRunDestination" : {
+          "disableOnlyActiveArch" : false,
+          "platform" : "macosx",
+          "sdk" : "macosx26.0",
+          "sdkVariant" : "macos",
+          "supportedArchitectures" : [
+            "arm64e",
+            "arm64",
+            "x86_64"
+          ],
+          "targetArchitecture" : "arm64"
+        },
+        "arenaInfo" : {
+          "buildIntermediatesPath" : "",
+          "buildProductsPath" : "",
+          "derivedDataPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData",
+          "indexDataStoreFolderPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/DataStore",
+          "indexEnableDataStore" : true,
+          "indexPCHPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/PrecompiledHeaders",
+          "pchPath" : ""
+        },
+        "configurationName" : "Debug",
+        "overrides" : {
+          "synthesized" : {
+            "table" : {
+              "DSTROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/ReleaseProducts",
+              "ENABLE_PREVIEWS" : "YES",
+              "OBJROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex",
+              "SYMROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Products"
+            }
+          }
+        }
+      }
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N117_protocal_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/117.protocal.xcplaygroundpage",
+      "parameters" : {
+        "action" : "build",
+        "activeArchitecture" : "arm64",
+        "activeRunDestination" : {
+          "disableOnlyActiveArch" : false,
+          "platform" : "macosx",
+          "sdk" : "macosx26.0",
+          "sdkVariant" : "macos",
+          "supportedArchitectures" : [
+            "arm64e",
+            "arm64",
+            "x86_64"
+          ],
+          "targetArchitecture" : "arm64"
+        },
+        "arenaInfo" : {
+          "buildIntermediatesPath" : "",
+          "buildProductsPath" : "",
+          "derivedDataPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData",
+          "indexDataStoreFolderPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/DataStore",
+          "indexEnableDataStore" : true,
+          "indexPCHPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/PrecompiledHeaders",
+          "pchPath" : ""
+        },
+        "configurationName" : "Debug",
+        "overrides" : {
+          "synthesized" : {
+            "table" : {
+              "DSTROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/ReleaseProducts",
+              "ENABLE_PREVIEWS" : "YES",
+              "OBJROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex",
+              "SYMROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Products"
+            }
+          }
+        }
+      }
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N118_Function_引参_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/118.Function&引参.xcplaygroundpage",
+      "parameters" : {
+        "action" : "build",
+        "activeArchitecture" : "arm64",
+        "activeRunDestination" : {
+          "disableOnlyActiveArch" : false,
+          "platform" : "macosx",
+          "sdk" : "macosx26.0",
+          "sdkVariant" : "macos",
+          "supportedArchitectures" : [
+            "arm64e",
+            "arm64",
+            "x86_64"
+          ],
+          "targetArchitecture" : "arm64"
+        },
+        "arenaInfo" : {
+          "buildIntermediatesPath" : "",
+          "buildProductsPath" : "",
+          "derivedDataPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData",
+          "indexDataStoreFolderPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/DataStore",
+          "indexEnableDataStore" : true,
+          "indexPCHPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/PrecompiledHeaders",
+          "pchPath" : ""
+        },
+        "configurationName" : "Debug",
+        "overrides" : {
+          "synthesized" : {
+            "table" : {
+              "DSTROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/ReleaseProducts",
+              "ENABLE_PREVIEWS" : "YES",
+              "OBJROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex",
+              "SYMROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Products"
+            }
+          }
+        }
+      }
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-N119_sorted_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/119.sorted.xcplaygroundpage",
+      "parameters" : {
+        "action" : "build",
+        "activeArchitecture" : "arm64",
+        "activeRunDestination" : {
+          "disableOnlyActiveArch" : false,
+          "platform" : "macosx",
+          "sdk" : "macosx26.0",
+          "sdkVariant" : "macos",
+          "supportedArchitectures" : [
+            "arm64e",
+            "arm64",
+            "x86_64"
+          ],
+          "targetArchitecture" : "arm64"
+        },
+        "arenaInfo" : {
+          "buildIntermediatesPath" : "",
+          "buildProductsPath" : "",
+          "derivedDataPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData",
+          "indexDataStoreFolderPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/DataStore",
+          "indexEnableDataStore" : true,
+          "indexPCHPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/PrecompiledHeaders",
+          "pchPath" : ""
+        },
+        "configurationName" : "Debug",
+        "overrides" : {
+          "synthesized" : {
+            "table" : {
+              "DSTROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/ReleaseProducts",
+              "ENABLE_PREVIEWS" : "YES",
+              "OBJROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex",
+              "SYMROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Products"
+            }
+          }
+        }
+      }
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-Untitled_Page_2_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/Untitled Page 2.xcplaygroundpage",
+      "parameters" : {
+        "action" : "build",
+        "activeArchitecture" : "arm64",
+        "activeRunDestination" : {
+          "disableOnlyActiveArch" : false,
+          "platform" : "macosx",
+          "sdk" : "macosx26.0",
+          "sdkVariant" : "macos",
+          "supportedArchitectures" : [
+            "arm64e",
+            "arm64",
+            "x86_64"
+          ],
+          "targetArchitecture" : "arm64"
+        },
+        "arenaInfo" : {
+          "buildIntermediatesPath" : "",
+          "buildProductsPath" : "",
+          "derivedDataPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData",
+          "indexDataStoreFolderPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/DataStore",
+          "indexEnableDataStore" : true,
+          "indexPCHPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/PrecompiledHeaders",
+          "pchPath" : ""
+        },
+        "configurationName" : "Debug",
+        "overrides" : {
+          "synthesized" : {
+            "table" : {
+              "DSTROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/ReleaseProducts",
+              "ENABLE_PREVIEWS" : "YES",
+              "OBJROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex",
+              "SYMROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Products"
+            }
+          }
+        }
+      }
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-Untitled_Page_PageSources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground/Pages/Untitled Page.xcplaygroundpage",
+      "parameters" : {
+        "action" : "build",
+        "activeArchitecture" : "arm64",
+        "activeRunDestination" : {
+          "disableOnlyActiveArch" : false,
+          "platform" : "macosx",
+          "sdk" : "macosx26.0",
+          "sdkVariant" : "macos",
+          "supportedArchitectures" : [
+            "arm64e",
+            "arm64",
+            "x86_64"
+          ],
+          "targetArchitecture" : "arm64"
+        },
+        "arenaInfo" : {
+          "buildIntermediatesPath" : "",
+          "buildProductsPath" : "",
+          "derivedDataPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData",
+          "indexDataStoreFolderPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/DataStore",
+          "indexEnableDataStore" : true,
+          "indexPCHPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/PrecompiledHeaders",
+          "pchPath" : ""
+        },
+        "configurationName" : "Debug",
+        "overrides" : {
+          "synthesized" : {
+            "table" : {
+              "DSTROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/ReleaseProducts",
+              "ENABLE_PREVIEWS" : "YES",
+              "OBJROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex",
+              "SYMROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Products"
+            }
+          }
+        }
+      }
+    },
+    {
+      "guid" : "PLAYGROUND-PRODUCT:sources-SwiftNote_Sources-PLAYGROUND-TARGET:sources-/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground",
+      "parameters" : {
+        "action" : "build",
+        "activeArchitecture" : "arm64",
+        "activeRunDestination" : {
+          "disableOnlyActiveArch" : false,
+          "platform" : "macosx",
+          "sdk" : "macosx26.0",
+          "sdkVariant" : "macos",
+          "supportedArchitectures" : [
+            "arm64e",
+            "arm64",
+            "x86_64"
+          ],
+          "targetArchitecture" : "arm64"
+        },
+        "arenaInfo" : {
+          "buildIntermediatesPath" : "",
+          "buildProductsPath" : "",
+          "derivedDataPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData",
+          "indexDataStoreFolderPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/DataStore",
+          "indexEnableDataStore" : true,
+          "indexPCHPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/PrecompiledHeaders",
+          "pchPath" : ""
+        },
+        "configurationName" : "Debug",
+        "overrides" : {
+          "synthesized" : {
+            "table" : {
+              "DSTROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/ReleaseProducts",
+              "ENABLE_PREVIEWS" : "YES",
+              "OBJROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Intermediates.noindex",
+              "SYMROOT" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Playgrounds/SwiftNote/Products"
+            }
+          }
+        }
+      }
+    }
+  ],
+  "containerPath" : "/Users/nupigm/Library/Mobile Documents/com~apple~CloudDocs/My folder/0006丨Program/SwiftNote.playground",
+  "continueBuildingAfterErrors" : true,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "activeArchitecture" : "arm64",
+    "activeRunDestination" : {
+      "disableOnlyActiveArch" : false,
+      "platform" : "macosx",
+      "sdk" : "macosx26.0",
+      "sdkVariant" : "macos",
+      "supportedArchitectures" : [
+        "arm64e",
+        "arm64",
+        "x86_64"
+      ],
+      "targetArchitecture" : "arm64"
+    },
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "",
+      "buildProductsPath" : "",
+      "derivedDataPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData",
+      "indexDataStoreFolderPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/nupigm/Library/Developer/Xcode/DerivedData/SwiftNote-gzphsynoiqgazvcjdrdoqcbmycrf/Index.noindex/PrecompiledHeaders",
+      "pchPath" : ""
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "synthesized" : {
+        "table" : {
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "YES",
+          "ONLY_ACTIVE_ARCH" : "YES"
+        }
+      }
+    }
+  },
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}
